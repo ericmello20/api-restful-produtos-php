@@ -1,0 +1,7 @@
+.vscode/
+.idea/
+*.log
+.env
+vendor/
+.DS_Store
+Thumbs.db
