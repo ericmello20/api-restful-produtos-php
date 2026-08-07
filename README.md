@@ -8,7 +8,7 @@ API RESTful desenvolvida em PHP para gerenciamento de produtos. O projeto permit
 - PDO
 - MySQL
 - JSON
-- Arquitetura em camadas simples: Model, Service e Repository
+- Arquitetura Hexagonal
 
 ## Descrição dos arquivos
 
